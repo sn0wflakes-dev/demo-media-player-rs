@@ -1,0 +1,7 @@
+[workspace]
+resolver = "3"
+members = ["app", "daemon", "ipc"]
+
+[workspace.dependencies]
+gpui = "0.3.0"
+gpui_platform = { version = "0.3.0", features = ["font-kit", "wayland", "x11"] }
