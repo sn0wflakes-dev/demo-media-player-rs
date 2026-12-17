@@ -1,7 +1,21 @@
 [workspace]
 resolver = "3"
-members = ["app", "daemon", "ipc"]
+members = ["app", "daemon", "ipc", "protocol"]
 
 [workspace.dependencies]
+# App dependencies
 gpui = "0.3.0"
 gpui_platform = { version = "0.3.0", features = ["font-kit", "wayland", "x11"] }
+
+# Daemon & Protocol dependencies
+tokio = { version = "1.54.2", features = ["full"] }
+tokio-util = { version = "0.7.20", features = ["codec"] }
+zbus = "6.6.0"
+
+# Protocol dependencies
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+
+
+# Generic dependencies
+thiserror = "2.0.21"
