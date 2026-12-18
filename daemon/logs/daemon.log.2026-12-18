@@ -1,0 +1,5 @@
+[2m2026-12-18T06:55:51.418865Z[0m [32m INFO[0m [2mdaemon::daemon[0m[2m:[0m [daemon] server listen on socket /tmp/playr.sock
+[2m2026-12-18T07:14:10.564649Z[0m [32m INFO[0m [2mdaemon::daemon[0m[2m:[0m [daemon] server listen on socket /tmp/playr.sock
+[2m2026-12-18T07:15:09.774145Z[0m [33m WARN[0m [2mdaemon::daemon[0m[2m:[0m client disconnected
+[2m2026-12-18T07:18:09.229218Z[0m [32m INFO[0m [2mdaemon::daemon[0m[2m:[0m [daemon] server listen on socket /tmp/playr.sock
+[2m2026-12-18T07:18:59.395477Z[0m [33m WARN[0m [2mdaemon::daemon[0m[2m:[0m client disconnected
