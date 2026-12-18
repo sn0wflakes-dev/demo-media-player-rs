@@ -1,7 +1,5 @@
 use serde::{Deserialize, Serialize};
 
-pub const PROTO_VER: u32 = 1;
-
 #[cfg_attr(test, derive(PartialEq))]
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub enum Button {

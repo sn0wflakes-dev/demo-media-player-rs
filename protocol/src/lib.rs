@@ -1,11 +1,15 @@
 use thiserror::Error;
 
-mod codec;
-mod messages;
-mod packet;
+pub mod codec;
+pub mod messages;
+pub mod packet;
 
 pub const HEADER_LEN: usize = 4;
 pub const MAX_LINE_LEN: usize = 64 * 1024;
+
+pub use codec::PacketCodec;
+pub use messages::{Button, MMetadata, MPlayer};
+pub use packet::{Body, Packet};
 
 #[derive(Debug, Error)]
 pub enum CodecError {
